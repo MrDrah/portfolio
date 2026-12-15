@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111314">
+    <meta name="description" content="I built BentoMinder to help families turn school lunch menus into a plan for which days to pack a bento.">
+    <link rel="icon" href="/monogram.svg" type="image/svg+xml">
+    <title>BentoMinder — Quentin Milavec</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="layout showcase app-showcase">
+      <header class="rail">
+        <div class="rail-inner">
+          <div class="identity">
+            <div class="monogram" data-monogram aria-hidden="true"><img src="/monogram.svg" width="72" height="72" alt=""></div>
+            <p class="name">Quentin<br class="desktop-break"> Milavec</p>
+            <p class="role">Technical Project Manager</p>
+            <a class="back-link" href="%BASE_URL%#projects"><span aria-hidden="true">←</span> All projects</a>
+          </div>
+          <nav class="section-nav" aria-label="On this page">
+            <a href="#overview" aria-current="location">Overview</a>
+            <a href="#screenshots">Screenshots</a>
+            <a href="#workflow">Workflow</a>
+          </nav>
+          <p class="rail-location"><span aria-hidden="true"></span> Based in Japan</p>
+        </div>
+      </header>
+      <main id="main" class="content" tabindex="-1">
+        <div class="canvas-light" aria-hidden="true"></div>
+        <div class="content-inner">
+          <section id="overview" aria-labelledby="overview-title" class="intro showcase-intro">
+            <p class="eyebrow"><span class="peach-mark" aria-hidden="true"></span> Project showcase</p>
+            <h1 id="overview-title">Bento<em>Minder</em></h1>
+            <p class="lede">I built BentoMinder to help families turn school lunch menus into a plan for which days to pack a bento.</p>
+            <div class="contact-links">
+              <a class="text-link" href="https://mrdrah.github.io/BentoMinder/">Web preview <span aria-hidden="true">↗</span><span class="link-note">Sign-in required</span></a>
+              <a class="text-link" href="https://github.com/MrDrah/BentoMinder">Public repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </section>
+          <section id="screenshots" class="section" aria-labelledby="screenshots-title">
+            <h2 id="screenshots-title">Inside the app</h2>
+            <p class="capture-note">Mobile screenshots from the app’s local test build, using a sample school menu and profile.</p>
+            <div class="phone-gallery">
+              <figure>
+                <a class="phone-frame" href="%BASE_URL%app-media/bentominder/meal-calendar.jpg" aria-label="Open monthly lunch calendar screenshot at full size">
+                  <img src="/app-media/bentominder/meal-calendar.jpg" width="786" height="1704" alt="BentoMinder’s mobile November calendar showing school lunch and bento days." decoding="async">
+                </a>
+                <figcaption><strong>Monthly lunch calendar</strong><span>The sample November menu appears as a calendar of school lunches and planned bento days.</span></figcaption>
+              </figure>
+              <figure>
+                <a class="phone-frame" href="%BASE_URL%app-media/bentominder/bento-suggestions.jpg" aria-label="Open bento suggestions screenshot at full size">
+                  <img src="/app-media/bentominder/bento-suggestions.jpg" width="786" height="1704" alt="BentoMinder’s mobile recipe suggestions for November 12 with a button to choose a recipe." decoding="async">
+                </a>
+                <figcaption><strong>Bento suggestions</strong><span>Pick a recipe for the selected date and check its prep time and ingredient notes.</span></figcaption>
+              </figure>
+            </div>
+          </section>
+          <section id="workflow" class="section" aria-labelledby="workflow-title">
+            <h2 id="workflow-title">From school menu to packed lunch</h2>
+            <ol class="process">
+              <li><h3>Review the menu</h3><p>Import the school’s lunch PDF and check the extracted dishes before adding them to the calendar.</p></li>
+              <li><h3>Choose a day</h3><p>Open a calendar date and decide whether to keep the school lunch or pack a bento.</p></li>
+              <li><h3>Pick a recipe</h3><p>Review suggested recipes, choose one for the day, and set a reminder.</p></li>
+            </ol>
+            <a class="text-link workflow-back" href="%BASE_URL%#projects"><span aria-hidden="true">←</span> Back to selected projects</a>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

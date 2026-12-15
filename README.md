@@ -1,6 +1,6 @@
 # Quentin Milavec · Technical Project Manager
 
-Static Vite portfolio for [GitHub Pages](https://mrdrah.github.io/portfolio/). CityCraft Studio is a [standalone showcase](https://mrdrah.github.io/portfolio/citycraft/).
+Static Vite portfolio for [GitHub Pages](https://mrdrah.github.io/portfolio/). Each project has a standalone showcase with its own HTML entry point.
 
 ## Run locally
 
@@ -17,6 +17,8 @@ Put public-ready, metadata-stripped JPEGs in `public/citycraft-media/`.
 | `enoshima-framed-print.jpg` | Gallery photograph of the finished print. |
 
 Keep the filenames to replace existing images. Update image dimensions, alt text, and captions in `citycraft/index.html` and, for the hero, in `index.html`. Label renders and photographs in the captions. Keep raw assets and confidential screenshots outside the checkout.
+
+For BentoMinder, Ember, and Cocktail Cabinet, put public-ready portrait screenshots in `public/app-media/<project>/`. Use sample records and a fresh browser profile. Keep the matching showcase HTML in sync with the filenames, dimensions, alt text, and captions. Each phone frame opens the original screenshot at full size.
 
 ## Update the résumé
 

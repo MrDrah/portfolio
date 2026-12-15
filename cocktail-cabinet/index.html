@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111314">
+    <meta name="description" content="I built an ingredient-first recipe finder so you can start with what’s already in your cabinet.">
+    <link rel="icon" href="/monogram.svg" type="image/svg+xml">
+    <title>Cocktail Cabinet — Quentin Milavec</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="layout showcase app-showcase">
+      <header class="rail">
+        <div class="rail-inner">
+          <div class="identity">
+            <div class="monogram" data-monogram aria-hidden="true"><img src="/monogram.svg" width="72" height="72" alt=""></div>
+            <p class="name">Quentin<br class="desktop-break"> Milavec</p>
+            <p class="role">Technical Project Manager</p>
+            <a class="back-link" href="%BASE_URL%#projects"><span aria-hidden="true">←</span> All projects</a>
+          </div>
+          <nav class="section-nav" aria-label="On this page">
+            <a href="#overview" aria-current="location">Overview</a>
+            <a href="#screenshots">Screenshots</a>
+            <a href="#workflow">Workflow</a>
+          </nav>
+          <p class="rail-location"><span aria-hidden="true"></span> Based in Japan</p>
+        </div>
+      </header>
+      <main id="main" class="content" tabindex="-1">
+        <div class="canvas-light" aria-hidden="true"></div>
+        <div class="content-inner">
+          <section id="overview" aria-labelledby="overview-title" class="intro showcase-intro">
+            <p class="eyebrow"><span class="peach-mark" aria-hidden="true"></span> Project showcase</p>
+            <h1 id="overview-title">Cocktail <em>Cabinet</em></h1>
+            <p class="lede">I built an ingredient-first recipe finder so you can start with what’s already in your cabinet.</p>
+            <div class="contact-links">
+              <a class="text-link" href="https://mrdrah.github.io/coktail/">Try the demo <span aria-hidden="true">↗</span></a>
+            </div>
+          </section>
+          <section id="screenshots" class="section" aria-labelledby="screenshots-title">
+            <h2 id="screenshots-title">Inside the app</h2>
+            <p class="capture-note">Mobile screenshots from a sample search for white rum, lime, sugar, mint, and soda water.</p>
+            <div class="phone-gallery">
+              <figure>
+                <a class="phone-frame" href="%BASE_URL%app-media/cocktail-cabinet/ingredient-matches.jpg" aria-label="Open ingredient matches screenshot at full size">
+                  <img src="/app-media/cocktail-cabinet/ingredient-matches.jpg" width="786" height="1704" alt="Cocktail Cabinet’s mobile results showing Mojito and Daiquiri with matched ingredients highlighted." decoding="async">
+                </a>
+                <figcaption><strong>Ingredient matches</strong><span>The sample search finds a Mojito and a Daiquiri and highlights the ingredients you already have.</span></figcaption>
+              </figure>
+              <figure>
+                <a class="phone-frame" href="%BASE_URL%app-media/cocktail-cabinet/mojito-recipe.jpg" aria-label="Open recipe and servings screenshot at full size">
+                  <img src="/app-media/cocktail-cabinet/mojito-recipe.jpg" width="786" height="1704" alt="Cocktail Cabinet’s mobile Mojito recipe with quantities adjusted for two servings." decoding="async">
+                </a>
+                <figcaption><strong>Recipe and servings</strong><span>Changing the serving count to two scales the recipe quantities.</span></figcaption>
+              </figure>
+            </div>
+          </section>
+          <section id="workflow" class="section" aria-labelledby="workflow-title">
+            <h2 id="workflow-title">From ingredients to a recipe</h2>
+            <ol class="process">
+              <li><h3>Enter what you have</h3><p>Add ingredients individually or paste a comma-separated list.</p></li>
+              <li><h3>See what matches</h3><p>Browse recipes that use those ingredients. If there’s no match, check recipes that need one more ingredient.</p></li>
+              <li><h3>Open a recipe</h3><p>Read the method and adjust the serving count to scale the quantities.</p></li>
+            </ol>
+            <a class="text-link workflow-back" href="%BASE_URL%#projects"><span aria-hidden="true">←</span> Back to selected projects</a>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

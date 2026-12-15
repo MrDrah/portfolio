@@ -8,6 +8,9 @@ export default defineConfig({
       input: {
         home: 'index.html',
         citycraft: 'citycraft/index.html',
+        bentominder: 'bentominder/index.html',
+        ember: 'ember/index.html',
+        cocktailCabinet: 'cocktail-cabinet/index.html',
       },
     },
   },
