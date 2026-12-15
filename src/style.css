@@ -100,8 +100,11 @@ section[id] { scroll-margin-top: 1.25rem; }
 .section { border-top: 1px solid var(--line); padding: clamp(1.65rem, 3vw, 2.9rem) 0 clamp(2.35rem, 4vw, 3.8rem); }
 h2 { font: 400 clamp(2.3rem, 3.35vw, 3.7rem)/1 var(--serif); letter-spacing: -.025em; margin-bottom: 1.25rem; }
 h3 { font-size: 1.06rem; font-weight: 850; line-height: 1.3; }
-.experience-grid, .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-.experience-grid { gap: clamp(1.25rem, 3vw, 3rem); }
+.experience-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: clamp(1.25rem, 3vw, 3rem);
+}
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .experience-grid p, .project p:not(.eyebrow), .process p { margin-top: .45rem; font-size: .93rem; }
 .project {
   padding: clamp(1rem, 2.05vw, 1.55rem); border: 1px solid var(--line); border-radius: .75rem;
