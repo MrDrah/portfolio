@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111314">
+    <meta name="description" content="CityCraft Studio turns a chosen location into a 3D-printable relief map. See the workshop, a Shibuya render, and a finished Enoshima print.">
+    <link rel="icon" href="/monogram.svg" type="image/svg+xml">
+    <title>CityCraft Studio — Quentin Milavec</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="layout showcase">
+      <header class="rail">
+        <div class="rail-inner">
+          <div class="identity">
+            <div class="monogram" data-monogram aria-hidden="true"><img src="/monogram.svg" width="72" height="72" alt=""></div>
+            <p class="name">Quentin<br class="desktop-break"> Milavec</p>
+            <p class="role">Technical Project Manager</p>
+            <a class="back-link" href="%BASE_URL%#projects"><span aria-hidden="true">←</span> All projects</a>
+          </div>
+          <nav class="section-nav" aria-label="On this page">
+            <a href="#overview" aria-current="location">Overview</a>
+            <a href="#workflow">Workflow</a>
+            <a href="#gallery">Gallery</a>
+          </nav>
+          <p class="rail-location"><span aria-hidden="true"></span> Based in Japan</p>
+        </div>
+      </header>
+      <main id="main" class="content" tabindex="-1">
+        <div class="canvas-light" aria-hidden="true"></div>
+        <div class="content-inner">
+          <section id="overview" aria-labelledby="overview-title" class="intro showcase-intro">
+            <p class="eyebrow"><span class="peach-mark" aria-hidden="true"></span> Project showcase</p>
+            <h1 id="overview-title">CityCraft <em>Studio.</em></h1>
+            <p class="lede">I built a local workshop that turns a chosen place into a 3D-printed relief map you can frame.</p>
+            <figure class="hero-media">
+              <img src="/citycraft-media/shibuya-render.jpg" width="1500" height="1125" alt="Top-down render of a Shibuya relief map with pale blue buildings in a light wooden frame" fetchpriority="high" decoding="async">
+              <figcaption><strong>Shibuya render</strong> <span>Framed-map concept</span></figcaption>
+            </figure>
+          </section>
+          <section id="workflow" class="section" aria-labelledby="workflow-title">
+            <h2 id="workflow-title">From location to framed map</h2>
+            <ol class="process">
+              <li><h3>Choose an area</h3><p>Search for a place, set the map boundary, and choose the dimensions of the physical print.</p></li>
+              <li><h3>Generate and inspect</h3><p>Build a relief model from elevation and mapped features. Inspect the terrain, streets, and buildings in the 3D preview before exporting.</p></li>
+              <li><h3>Print and frame</h3><p>Export an STL for a single-color print or a 3MF for a multicolor print. Slice and print the model, then fit the relief into its frame.</p></li>
+            </ol>
+          </section>
+          <section id="gallery" class="section gallery" aria-labelledby="gallery-title">
+            <h2 id="gallery-title">Gallery</h2>
+            <figure>
+              <a class="image-link" href="%BASE_URL%citycraft-media/shibuya-workshop.jpg" aria-label="Open full CityCraft workshop screenshot">
+                <img src="/citycraft-media/shibuya-workshop.jpg" width="1500" height="843" alt="CityCraft workshop showing the selected Shibuya area, a 3D model render, and print settings" loading="lazy" decoding="async">
+              </a>
+              <figcaption><strong>Workshop screenshot</strong> <span>Shibuya area selection and in-app model render. Basemap © GSI Japan.</span></figcaption>
+            </figure>
+            <figure class="print-photo">
+              <img src="/citycraft-media/enoshima-framed-print.jpg" width="1125" height="1500" alt="Photograph of a pale relief print of the Enoshima coastline in a wood frame" loading="lazy" decoding="async">
+              <figcaption><strong>Finished print photograph</strong> <span>Enoshima relief in a wooden frame.</span></figcaption>
+            </figure>
+            <a class="text-link" href="%BASE_URL%#projects"><span aria-hidden="true">←</span> Back to selected projects</a>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

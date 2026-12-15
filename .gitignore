@@ -1,0 +1,8 @@
+node_modules/
+dist/
+preview/
+resume/
+*.docx
+*.doc
+.env*
+City craft img/
